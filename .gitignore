@@ -18,17 +18,15 @@ yarn-error.log*
 *.tsbuildinfo
 
 # Ignore IDE/editor-specific files
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
 
 # Ignore environment files (if applicable)
-.env
-.env.local
-.env.development
-.env.production
-.env.test
 
 # Ignore Jest coverage and test output
 coverage/
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
